@@ -1,1 +1,1 @@
-Run : fastapi dev main.py --reload
+Run: fastapi dev main.py --reload
