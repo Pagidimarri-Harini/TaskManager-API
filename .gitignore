@@ -1,0 +1,14 @@
+# Environment variables (keeps secrets safe)
+.env
+
+# Virtual environment
+env/
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# VS Code editor settings
+.vscode/
